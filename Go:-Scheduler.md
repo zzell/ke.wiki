@@ -1,10 +1,6 @@
 https://www.ardanlabs.com/blog/2018/08/scheduling-in-go-part2.html \
 https://www.youtube.com/watch?v=YHRO5WQGh0k&ab_channel=GopherAcademy
 
-- **P** - Processor (represents virtual core)
-- **M** - Machine (OS Thread)
-- **G** - Goroutine
-
 **Thread states:**
 - **Waiting**: The Thread is stopped and waiting for something in order to continue - disk, network, system calls or synchronization calls (atomic, mutexes).
 - **Runnable**: The Thread wants time on a core so it can execute its assigned machine instructions.
