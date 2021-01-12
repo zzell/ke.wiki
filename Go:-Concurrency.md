@@ -15,26 +15,6 @@ https://blog.golang.org/race-detector
 go run -race main.go # will run race detector. same for build, get, test and install
 ```
 
-### Profiling tools (pprof, http/pprof, profile)
-There are two pprof implementations available:
-
-- net/http/pprof
-- runtime/pprof
-
-``` go
-import "runtime/pprof"
-
-file, _ := os.Create(filepath.Join("cpu.pprof")) // create a file for profiler output
-pprof.StartCPUProfile(file)                      // start CPU Profiler
-pprof.StopCPUProfile()                           // write results to the file
-```
-
-Web view:
-
-``` shell
-go tool pprof -http=:8080 cpu.pprof
-```
-
 ### Flappy (flaky) tests
 A flaky test is a test which could fail or pass for the same configuration.
 - Concurrency
@@ -44,7 +24,6 @@ to find them:
 ```sh
 go test -count=20
 ```
-
 
 ### Go concurrency patterns
 #### Pipelines
