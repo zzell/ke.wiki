@@ -1,4 +1,4 @@
-### Microservices architecture
+### Microservice architecture
 
 Microservices is a technique for structuring an application as collection of services.
 Pros:
